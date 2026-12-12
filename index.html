@@ -3,151 +3,274 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ibrahim Hussain | Web and ERP Developer in Karachi</title>
-<meta name="description" content="Ibrahim Hussain builds ERPs (Frappe/ERPNext), Django apps and websites, and deploys them with Docker and cloud.">
-<link rel="canonical" href="https://ibrahim-hussain-dev.github.io/">
-<meta property="og:title" content="Ibrahim Hussain | Web and ERP Developer">
-<meta property="og:description" content="ERPs, Django apps, websites and technical SEO.">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Ibrahim Hussain","jobTitle":"Web and ERP Developer",
-"url":"https://ibrahim-hussain-dev.github.io/",
-"sameAs":["https://github.com/ibrahim-hussain-dev","https://linkedin.com/in/ibrahim-husain-071a1b24b"]}
-</script>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Ibrahim Hussain | Web, ERP and SEO Developer</title>
+<meta name="description" content="Portfolio of Ibrahim Hussain: Django and Frappe apps, Shopify and WordPress websites, and technical SEO results.">
+<meta property="og:title" content="Ibrahim Hussain | Web, ERP and SEO Developer">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#eef1f4;--card:#fff;--ink:#14213d;--muted:#566178;--line:#d5dbe3;--blue:#2440d8;--tint:#e8ecff}
+:root{--night:#17113a;--violet:#6d4aff;--coral:#ff6f59;--mint:#3fe0b0;--paper:#f5f3fc;--ink:#1d1836;--muted:#625d7d;--line:#ded9f0}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
-a{color:var(--blue)}
-:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-header{position:sticky;top:0;z-index:2;background:var(--ink);color:#fff;display:flex;gap:16px;align-items:center;padding:10px 24px}
-header b{white-space:nowrap}
-#q{margin-left:auto;width:min(420px,100%);padding:8px 12px;border:0;border-radius:6px;font:inherit}
-.desk{max-width:1080px;margin:auto;display:grid;grid-template-columns:170px minmax(0,1fr);gap:32px;padding:32px 24px}
-nav{position:sticky;top:88px;align-self:start;display:flex;flex-direction:column;gap:4px}
-nav a{color:var(--ink);text-decoration:none;padding:6px 10px;border-radius:6px}
-nav a:hover{background:var(--tint)}
-h1{font:700 clamp(2rem,5vw,3.4rem)/1.08 "Bricolage Grotesque",sans-serif;max-width:17ch}
-h2{font-size:1.25rem;margin:48px 0 12px;scroll-margin-top:80px}
-.lead{color:var(--muted);max-width:60ch;margin:16px 0 20px}
-.btn{display:inline-block;padding:9px 18px;border-radius:6px;border:1px solid var(--blue);text-decoration:none;font-weight:600;margin:0 8px 8px 0}
-.btn.main{background:var(--blue);color:#fff}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-.filters button{font:inherit;padding:4px 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);cursor:pointer}
-.list{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-details+details{border-top:1px solid var(--line)}
-summary{cursor:pointer;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 18px;font-weight:600}
-summary:hover,details[open] summary{background:var(--tint)}
-summary span{font-weight:400;font-size:.85rem;color:var(--muted)}
-dl{display:grid;grid-template-columns:110px 1fr;gap:8px 16px;padding:16px 18px}
-dt{color:var(--muted)}
-.log{border-left:2px solid var(--line);padding-left:20px}
-.log li{list-style:none;position:relative;margin-bottom:20px}
-.log li::before{content:"";position:absolute;left:-27px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--blue)}
-.log small{display:block;color:var(--muted)}
-#none{display:none;padding:18px}
-@media(max-width:720px){
-  .desk{grid-template-columns:1fr;gap:16px;padding:20px 16px}
-  header{padding:10px 16px}
-  nav{position:static;flex-direction:row;flex-wrap:wrap}
-  dl{grid-template-columns:1fr;gap:2px}
-  dd{margin-bottom:8px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font:16px/24px Manrope,system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+h1,h2,h3{font-family:Sora,sans-serif}
+h1{font-size:clamp(36px,5vw,56px);line-height:1.15}
+h2{font-size:32px;line-height:40px;margin-bottom:16px}
+h3{font-size:18px;line-height:24px}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.wrap{width:min(1120px,100% - 32px);margin:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--night);color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 0}
+nav b{margin-right:auto;font-family:Sora}
+nav a{text-decoration:none;padding:8px;border-radius:8px}
+nav a.on{background:#ffffff26;font-weight:600}
+#bar{height:4px;width:0;background:linear-gradient(90deg,var(--coral),var(--mint))}
+section{padding:48px 0;scroll-margin-top:56px}
+.hero{background:radial-gradient(circle at 85% 0,#6d4aff80,transparent 50%),var(--night);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:5fr 6fr;gap:48px;align-items:center}
+.hero .wrap>*{min-width:0}
+.hero p{margin:16px 0 24px;color:#cfc9f0}
+.btn{display:inline-block;padding:8px 24px;border-radius:32px;border:2px solid var(--mint);background:none;text-decoration:none;font-weight:600;margin:0 8px 8px 0}
+.btn.fill{background:var(--mint);color:var(--night)}
+.win{display:block;width:100%;border:0;padding:0;text-align:left;background:#fff;color:var(--ink);border-radius:16px;overflow:hidden;box-shadow:0 24px 48px #0008;transition:transform .2s}
+.top{display:flex;gap:8px;align-items:center;padding:8px 16px;font-size:14px}
+.top i{width:8px;height:8px;border-radius:50%;background:var(--coral)}
+.top i+i{background:#ffc75a}.top i+i+i{background:var(--mint)}
+.shot{display:grid;place-items:center;position:relative;overflow:hidden;aspect-ratio:16/10;background:linear-gradient(135deg,var(--violet),var(--coral));color:#fff;font:700 20px Sora,sans-serif;text-align:center}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:object-position 6s linear}
+.win:hover img,.card:hover img,.card:focus-visible img{object-position:bottom}
+.dots{display:flex;justify-content:center;flex-wrap:wrap;margin-top:8px}
+.dots button{width:24px;height:24px;border:0;background:none}
+.dots button::after{content:"";display:block;width:8px;height:8px;margin:auto;border-radius:8px;background:#fff6}
+.dots button[aria-pressed=true]::after{width:24px;background:var(--mint)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-24px;position:relative}
+.stats div{background:#fff;border-radius:16px;padding:16px 24px;box-shadow:0 8px 24px #17113a1a;color:var(--muted)}
+.stats b{display:block;font:700 28px/40px Sora,sans-serif;color:var(--violet)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chips button,.chips span{padding:4px 16px;border-radius:32px;border:1px solid var(--line);background:#fff}
+.chips button[aria-pressed=true]{background:var(--night);color:#fff;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:24px}
+.card{display:flex;flex-direction:column;text-align:left;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 32px #6d4aff33}
+.card .body{display:block;padding:16px 24px}
+.card small,.muted{display:block;color:var(--muted);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{font-size:12px;padding:0 8px;border-radius:8px;background:#ece8ff}
+.panel{background:#fff;border-radius:16px;padding:24px}
+.row{margin-top:16px}
+.track{display:grid;grid-template-columns:1fr 48px;gap:8px;align-items:center;margin-top:8px}
+.track i{height:16px;border-radius:8px;background:var(--line);transition:width .8s}
+.track.after i{background:linear-gradient(90deg,var(--violet),var(--mint))}
+.time{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px}
+.time article{background:#fff;border-radius:16px;padding:24px;border-top:4px solid var(--violet)}
+.contact{background:var(--night);color:#fff;text-align:center}
+dialog{margin:auto;border:0;border-radius:16px;width:min(880px,100% - 32px);max-height:90vh;color:var(--ink)}
+dialog::backdrop{background:#17113acc}
+.full{max-height:50vh;overflow:auto;background:var(--line);text-align:center}
+.full img{display:block;width:100%}
+.info{padding:24px}
+.info ul{margin:16px 0 0 24px}
+.info .actions{margin-top:24px}
+.info .btn{border-color:var(--violet)}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header>
-  <b>Ibrahim Hussain</b>
-  <input id="q" type="search" placeholder="Search projects, e.g. django ( / )" aria-label="Search projects">
-</header>
-
-<div class="desk">
-<nav aria-label="Sections">
-  <a href="#home">Home</a>
-  <a href="#projects">Projects</a>
-  <a href="#experience">Experience</a>
-  <a href="#skills">Skills</a>
-  <a href="#contact">Contact</a>
+<nav>
+  <div class="wrap">
+    <b>Ibrahim Hussain</b>
+    <a href="#work">Work</a><a href="#seo">SEO</a><a href="#skills">Skills</a><a href="#journey">Experience</a><a href="#contact">Contact</a>
+  </div>
+  <div id="bar"></div>
 </nav>
 
-<main id="home">
-  <h1>I build ERPs and websites, then ship them to production.</h1>
-  <p class="lead">Web and ERP developer in Karachi. I work with Frappe/ERPNext, Django, Shopify and WordPress, and handle deployment and technical SEO too.</p>
-  <a class="btn main" href="mailto:iibrahimhere@gmail.com?subject=Project%20enquiry">Email me</a>
-  <a class="btn" href="https://github.com/ibrahim-hussain-dev">GitHub</a>
-
-  <h2 id="projects">Projects</h2>
-  <div class="filters">
-    <button data-q="">All</button>
-    <button data-q="frappe">Frappe</button>
-    <button data-q="django">Django</button>
-    <button data-q="c#">Unity</button>
+<section class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <h1>I build business software and websites that get found.</h1>
+      <p>Web and ERP developer in Karachi. Django and Frappe apps, Shopify and WordPress sites, deployment and technical SEO.</p>
+      <a class="btn fill" href="#work">See my work</a>
+      <a class="btn" href="#contact">Contact me</a>
+    </div>
+    <div>
+      <button class="win" id="win"></button>
+      <div class="dots" id="dots"></div>
+    </div>
   </div>
-  <div class="list">
-    <details open>
-      <summary>Gym ERP <span>Client project</span></summary>
-      <dl><dt>Stack</dt><dd>Frappe, ERPNext, Linux</dd><dt>What it does</dt><dd>Handles gym memberships, billing and daily operations.</dd></dl>
-    </details>
-    <details>
-      <summary>Alumni Student Management Portal <span>University project</span></summary>
-      <dl><dt>Stack</dt><dd>Django, Python</dd><dt>What it does</dt><dd>Manages alumni and student records for UITU in one portal.</dd></dl>
-    </details>
-    <details>
-      <summary>Software Agency Management System <span>Personal project</span></summary>
-      <dl><dt>Stack</dt><dd>Django, Python</dd><dt>What it does</dt><dd>Manages the day-to-day operations of a software agency.</dd></dl>
-    </details>
-    <details>
-      <summary>Point of Sale System <span>Software project</span></summary>
-      <dl><dt>Focus</dt><dd>Inventory and sales</dd><dt>What it does</dt><dd>Tracks stock and sales through a simple interface.</dd></dl>
-    </details>
-    <details>
-      <summary>VR Digital Logic Lab <span>Final year project</span></summary>
-      <dl><dt>Stack</dt><dd>Unity, C#</dd><dt>What it does</dt><dd>Simulates digital logic experiments in virtual reality.</dd></dl>
-    </details>
-    <p id="none">No project matches. Try "django" or clear the search.</p>
-  </div>
+</section>
 
-  <h2 id="experience">Experience</h2>
-  <ul class="log">
-    <li><b>Outcast Solutions</b><small>2026 to present, remote</small>Web, ERP and SEO work for clients.</li>
-    <li><b>Weblitt Pvt. Ltd.</b><small>2024 to 2026, Karachi</small>Custom Shopify and WordPress development, hosting and technical SEO.</li>
-    <li><b>UITU</b><small>2022 to 2026</small>Bachelor of Electrical Engineering (Computer Systems).</li>
-  </ul>
-
-  <h2 id="skills">Skills</h2>
-  <div class="list"><dl>
-    <dt>Build</dt><dd>Django, Frappe/ERPNext, Shopify, WordPress, JavaScript, Python</dd>
-    <dt>Deploy</dt><dd>Docker, Ubuntu, AWS, Oracle Cloud, cPanel/WHM, DNS, SSL</dd>
-    <dt>Grow</dt><dd>Technical SEO, Core Web Vitals, GA4, GTM, Search Console</dd>
-  </dl></div>
-
-  <h2 id="contact">Contact</h2>
-  <p>Email <a href="mailto:iibrahimhere@gmail.com">iibrahimhere@gmail.com</a> or connect on <a href="https://linkedin.com/in/ibrahim-husain-071a1b24b">LinkedIn</a>.</p>
-</main>
+<div class="wrap stats">
+  <div><b>2+</b>years building for the web</div>
+  <div><b>3</b>business applications</div>
+  <div><b>6</b>websites and stores</div>
+  <div><b>+572%</b>search clicks on one client site</div>
 </div>
 
+<section id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <div class="chips" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="seo"><div class="wrap">
+  <h2>SEO results</h2>
+  <div class="chips" id="sites"></div>
+  <div class="panel" id="chart"></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <p class="muted">Highlighted buttons show the matching projects.</p>
+  <div class="chips" style="margin-top:16px">
+    <button data-skill="Django">Django</button><button data-skill="Frappe">Frappe/ERPNext</button>
+    <button data-skill="Shopify">Shopify</button><button data-skill="WordPress">WordPress</button>
+    <button data-skill="Python">Python</button>
+    <span>JavaScript</span><span>SQL</span><span>Docker</span><span>Ubuntu</span><span>AWS</span><span>Oracle Cloud</span>
+    <span>cPanel/WHM</span><span>Core Web Vitals</span><span>GA4 and GTM</span><span>Search Console</span><span>Semrush</span><span>Ahrefs</span>
+  </div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="time">
+    <article><h3>Outcast Solutions</h3><span class="muted">2026 to present, remote</span><p>Web, ERP and SEO development for clients and in-house software.</p></article>
+    <article><h3>Weblitt Pvt. Ltd.</h3><span class="muted">2024 to 2026, Karachi</span><p>Shopify and WordPress development, hosting and technical SEO.</p></article>
+    <article><h3>UIT, Karachi</h3><span class="muted">2022 to 2026</span><p>Bachelor of Electrical Engineering (Computer Systems).</p></article>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Have a project in mind?</h2>
+  <p style="margin-bottom:24px">iibrahimhere@gmail.com</p>
+  <a class="btn fill" href="mailto:iibrahimhere@gmail.com?subject=Project%20enquiry">Email me</a>
+  <button class="btn" id="copy">Copy email</button>
+  <a class="btn" href="https://linkedin.com/in/ibrahim-husain-071a1b24b" target="_blank" rel="noopener">LinkedIn</a>
+  <a class="btn" href="https://github.com/ibrahim-hussain-dev" target="_blank" rel="noopener">GitHub</a>
+</div></section>
+
+<dialog id="dlg" aria-label="Project details"></dialog>
+
 <script>
-const q = document.getElementById('q');
-const rows = document.querySelectorAll('#projects ~ .list details');
-const none = document.getElementById('none');
-function filter(){
-  const term = q.value.trim().toLowerCase();
-  let shown = 0;
-  rows.forEach(r => {
-    const match = r.textContent.toLowerCase().includes(term);
-    r.hidden = !match;
-    if (match) shown++;
-  });
-  none.style.display = shown ? 'none' : 'block';
+const P = [
+ {id:'alumni',cat:'app',name:'Alumni Management Portal',type:'Web application for UIT Karachi',tech:['Django','Python','PostgreSQL'],
+  about:'One searchable system for more than 3,200 alumni records.',
+  points:['Dashboard filtered by department, program and batch','Data import and report export','Data health panel for missing or doubtful records']},
+ {id:'agency',cat:'app',name:'Agency Management System',type:'Software for Outcast Solutions',tech:['Django','HTMX','Python'],
+  about:'Runs an agency\'s daily work from client to timesheet.',
+  points:['Task list, board and planner','Content calendar and retainer tracking','Timers, timesheets and team workload']},
+ {id:'gym',cat:'app',name:'Gym Management ERP',type:'Client ERP',tech:['Frappe','Python','Linux'],
+  about:'Memberships, billing and daily operations for a gym.',
+  points:['Members, plans and attendance','Invoices, payments and expenses','Revenue, retention and trainer commission reports']},
+ {id:'mushkmahal',cat:'Shopify',name:'Mushk Mahal',type:'Attar and perfume store',tech:['Shopify','Liquid'],url:'https://mushkmahal.com',
+  about:'Online store for a Karachi perfume brand.',
+  points:['Collections by fragrance family','Product reviews and sale campaigns','WhatsApp chat']},
+ {id:'martinela',cat:'Shopify',name:'Martinela',type:'Jewelry store',tech:['Shopify','Liquid'],url:'',
+  about:'Store for fine and fashion jewelry.',
+  points:['Separate fine and fashion collections','Shop the look section','Image comparison slider']},
+ {id:'kaasni',cat:'WordPress',name:'Kaasni',type:'Couture house website',tech:['WordPress','PHP'],url:'',
+  about:'Website for a Karachi bespoke couture label.',
+  points:['Women and men collections','Custom order enquiry form','Instagram feed and WhatsApp']},
+ {id:'ignite',cat:'WordPress',name:'Ignite Car Rental',type:'Car rental in Dubai',tech:['WordPress','PHP'],url:'',
+  about:'Fleet website for a luxury and daily car rental business.',
+  points:['Search by brand, type and price','Fleet listings with daily rates','Blog and WhatsApp enquiries']},
+ {id:'carremovals',cat:'WordPress',name:'Auto Car Removals',type:'Car wreckers in Brisbane',tech:['WordPress','Elementor'],url:'https://autocarremovals.com',
+  about:'Lead generation website for a car removal service.',
+  points:['Quote request form','Google reviews','Local SEO pages and blog']},
+ {id:'outcast',cat:'WordPress',name:'Outcast Solutions',type:'Agency website',tech:['WordPress','PHP'],url:'https://outcastsolutions.us',
+  about:'Company website presenting the agency\'s services.',
+  points:['Service pages','Portfolio and blog','Project enquiry calls to action']}
+];
+const S = [
+ {tab:'Client site A',note:'Last 90 days compared with the 90 before. The client was also running Meta Ads.',rows:[['Impressions',1660,6900,'1.7K','6.9K'],['Clicks',36,242,'36','242'],['Search visitors',33,222,'33','222']]},
+ {tab:'Client site B',note:'Change over 2 months.',rows:[['Impressions',4700,7400,'4.7K','7.4K'],['Clicks',5,11,'5','11'],['Search visitors',30,59,'30','59']]},
+ {tab:'Client site C',note:'Change over 3 months. The later impressions include a one day spike.',rows:[['Impressions',1100,7300,'1.1K','7.3K'],['Clicks',43,70,'43','70'],['Search visitors',59,160,'59','160']]}
+];
+
+const $ = id => document.getElementById(id);
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const shot = p => `<span class="shot">${p.name}<img src="images/${p.id}.jpg" alt="${p.name} screenshot" onerror="this.remove()"></span>`;
+const tags = p => `<span class="tags">${p.tech.map(t=>`<span>${t}</span>`).join('')}</span>`;
+const press = (box, key) => box.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === key));
+
+/* projects */
+let list = P, current = 0;
+function render(key){
+  list = key === 'all' ? P : P.filter(p => p.cat === key || p.tech.includes(key));
+  $('grid').innerHTML = list.map((p,i)=>`<button class="card" data-i="${i}">${shot(p)}<span class="body"><h3>${p.name}</h3><small>${p.type}</small>${tags(p)}</span></button>`).join('');
+  press($('filters'), key);
 }
-q.addEventListener('input', () => { filter(); document.getElementById('projects').scrollIntoView(); });
-document.querySelectorAll('.filters button').forEach(b =>
-  b.addEventListener('click', () => { q.value = b.dataset.q; filter(); }));
-document.addEventListener('keydown', e => {
-  if (e.key === '/' && document.activeElement !== q) { e.preventDefault(); q.focus(); }
-});
+$('filters').innerHTML = [['all','All'],['app','Apps and ERP'],['Shopify','Shopify'],['WordPress','WordPress']].map(([k,t])=>`<button data-k="${k}">${t}</button>`).join('');
+$('filters').onclick = e => e.target.dataset.k && render(e.target.dataset.k);
+$('grid').onclick = e => { const c = e.target.closest('.card'); if (c) show(list, +c.dataset.i); };
+document.querySelectorAll('[data-skill]').forEach(b => b.onclick = () => { render(b.dataset.skill); $('work').scrollIntoView(); });
+render('all');
+
+/* popup */
+const dlg = $('dlg');
+let shown = P;
+function show(arr, i){
+  shown = arr; current = (i + arr.length) % arr.length;
+  const p = arr[current];
+  dlg.innerHTML = `<div class="full"><img src="images/${p.id}.jpg" alt="${p.name} screenshot" onerror="this.parentNode.textContent='Screenshot: images/${p.id}.jpg'"></div>
+  <div class="info"><h3>${p.name}</h3><span class="muted">${p.type}</span><p>${p.about}</p><ul>${p.points.map(x=>`<li>${x}</li>`).join('')}</ul>${tags(p)}
+  <div class="actions">${p.url?`<a class="btn" href="${p.url}" target="_blank" rel="noopener">Visit site</a>`:''}
+  <button class="btn" data-go="-1">Previous</button><button class="btn" data-go="1">Next</button><button class="btn" data-go="0">Close</button></div></div>`;
+  if (!dlg.open) dlg.showModal();
+}
+dlg.onclick = e => {
+  const go = e.target.dataset.go;
+  if (e.target === dlg || go === '0') dlg.close();
+  else if (go) show(shown, current + Number(go));
+};
+
+/* hero slideshow */
+let h = 0, paused = false;
+function hero(i){
+  h = i;
+  $('win').innerHTML = `<span class="top"><i></i><i></i><i></i>${P[i].name}</span>${shot(P[i])}`;
+  press($('dots'), String(i));
+}
+$('dots').innerHTML = P.map((p,i)=>`<button data-k="${i}" aria-label="Show ${p.name}"></button>`).join('');
+$('dots').onclick = e => e.target.dataset.k && hero(+e.target.dataset.k);
+$('win').onclick = () => show(P, h);
+$('win').onmouseenter = () => paused = true;
+$('win').onmouseleave = () => { paused = false; $('win').style.transform = ''; };
+$('win').onmousemove = e => {
+  if (calm) return;
+  const r = $('win').getBoundingClientRect();
+  const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+  $('win').style.transform = `perspective(1000px) rotateY(${x*6}deg) rotateX(${-y*6}deg)`;
+};
+hero(0);
+if (!calm) setInterval(() => { if (!paused && !dlg.open) hero((h+1) % P.length); }, 4000);
+
+/* SEO chart */
+function chart(n){
+  const s = S[n];
+  $('chart').innerHTML = `<p class="muted">${s.note}</p>` + s.rows.map(([label,a,b,at,bt])=>`<div class="row"><b>${label}</b>
+  <div class="track"><span><i style="display:block;width:${a/b*100}%"></i></span><span>${at}</span></div>
+  <div class="track after"><span><i style="display:block;width:0"></i></span><b>${bt}</b></div></div>`).join('') + '<p class="muted" style="margin-top:16px">Grey is before, colour is after.</p>';
+  setTimeout(() => $('chart').querySelectorAll('.after i').forEach(i => i.style.width = '100%'), 50);
+  press($('sites'), String(n));
+}
+$('sites').innerHTML = S.map((s,i)=>`<button data-k="${i}">${s.tab}</button>`).join('');
+$('sites').onclick = e => e.target.dataset.k && chart(+e.target.dataset.k);
+chart(0);
+
+/* scroll progress, active menu, copy email */
+addEventListener('scroll', () => {
+  const d = document.documentElement;
+  $('bar').style.width = d.scrollTop / (d.scrollHeight - d.clientHeight) * 100 + '%';
+}, {passive:true});
+const spy = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) document.querySelectorAll('nav a').forEach(a => a.classList.toggle('on', a.hash === '#' + en.target.id));
+}), {rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('section').forEach(s => spy.observe(s));
+$('copy').onclick = () => navigator.clipboard.writeText('iibrahimhere@gmail.com')
+  .then(() => $('copy').textContent = 'Email copied')
+  .catch(() => $('copy').textContent = 'Copy failed, select the address above');
 </script>
 </body>
 </html>
